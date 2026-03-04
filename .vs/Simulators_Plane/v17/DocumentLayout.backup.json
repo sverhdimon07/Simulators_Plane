@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|s:\\unity\\unity backup\\simulators_plane\\assets\\scripts\\hud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\hud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\assets\\scripts\\planecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HUD.cs",
+              "DocumentMoniker": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\HUD.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HUD.cs",
+              "ToolTip": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\HUD.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HUD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:00:39.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlaneController.cs",
+              "DocumentMoniker": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlaneController.cs",
+              "ToolTip": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlaneController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:59:38.053Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

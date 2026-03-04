@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\assets\\scripts\\planecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|s:\\unity\\unity backup\\simulators_plane\\assets\\scripts\\planewingaerodynamics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planewingaerodynamics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|s:\\unity\\unity backup\\simulators_plane\\assets\\scripts\\planehud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planehud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|s:\\unity\\unity backup\\simulators_plane\\assets\\scripts\\planetailaerodynamics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D1DB88-7F23-EC5D-72EB-E65BD64E2E5D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\planetailaerodynamics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlaneHUD.cs",
+              "DocumentMoniker": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneHUD.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlaneHUD.cs",
+              "ToolTip": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneHUD.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlaneHUD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:03:39.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlaneController.cs",
+              "DocumentMoniker": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlaneController.cs",
+              "ToolTip": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlaneController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T19:59:38.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlaneWingAerodynamics.cs",
+              "DocumentMoniker": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneWingAerodynamics.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlaneWingAerodynamics.cs",
+              "ToolTip": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneWingAerodynamics.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlaneWingAerodynamics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:03:43.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlaneTailAerodynamics.cs",
+              "DocumentMoniker": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneTailAerodynamics.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlaneTailAerodynamics.cs",
+              "ToolTip": "S:\\UNITY\\UNITY BACKUP\\Simulators_Plane\\Assets\\Scripts\\PlaneTailAerodynamics.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlaneTailAerodynamics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:03:41.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
